@@ -1,0 +1,135 @@
+/* O @import deve ser sempre a primeira linha do arquivo */
+@import url('https://googleapis.com');
+
+html {
+  scroll-behavior: smooth;
+}
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: 'Roboto', sans-serif;
+  background-color: #45cc9f;
+  color: #333333;
+}
+
+/* Cabeçalho */
+.topo {
+  background-color: #2b886c;
+  color: #b5f3ad;
+  padding: 16px 32px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center; /* Corrigido de align-self para align-items */
+  position: sticky;
+  top: 0;
+  z-index: 100; /* Garante que o menu fique sempre por cima dos cards */
+}
+
+.menu a {
+  color: #b4f87c;
+  text-decoration: none;
+  margin-left: 20px;
+  font-weight: bold;
+}
+
+.menu a:hover {
+  color: aqua;
+}
+
+/* Container e Seções */
+.container {
+  max-width: 1000px;
+  margin: 0 auto;
+  padding: 20px;
+}
+
+.secao-loja {
+  margin-bottom: 50px;
+  scroll-margin-top: 80px;
+}
+
+.secao-loja h2 {
+  margin-bottom: 20px;
+  border-left: 5px solid black;
+  padding-left: 10px;
+}
+
+/* Grade de Produtos */
+.grade-produto {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr); /* Forma mais limpa de escrever 1fr 1fr 1fr */
+  gap: 20px;
+}
+
+/* Estilo Base para TODOS os cards */
+.card {
+  background-color: rgba(255, 87, 227, 0.555);
+  padding: 15px;
+  border-radius: 10px;
+  text-align: center;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.6);
+}
+
+/* Variações de cor (no HTML, use class="card card1", class="card card2", etc.) */
+.card1 { background-color: rgba(17, 30, 146, 0.555); }
+.card2 { background-color: rgba(63, 230, 63, 0.555); }
+.card3 { background-color: rgba(212, 188, 47, 0.555); }
+
+/* Aplica a todas as imagens dentro de qualquer card */
+.card img {
+  width: 100%; /* Adicionado o % que faltava */
+  height: 300px;
+  object-fit: cover;
+  border-radius: 6px;
+  margin-bottom: 10px;
+}
+
+.card h3 {
+  font-size: 1.1rem;
+  margin-bottom: 6px;
+}
+
+.preco {
+  font-size: 1.1rem;
+  font-weight: bold;
+  color: #ffffff; /* Branco dá melhor leitura nos fundos coloridos */
+  text-shadow: 1px 1px 2px rgba(0,0,0,0.5);
+  margin-bottom: 12px;
+}
+
+.btn-comprar {
+  display: inline-block;
+  background-color: #f8f8f8;
+  color: #333333;
+  text-decoration: none;
+  padding: 10px 20px;
+  border-radius: 5px;
+  font-size: 0.9rem;
+  font-weight: bold;
+}
+
+.btn-comprar:hover {
+  background-color: aqua;
+  cursor: pointer;
+}
+
+/* Responsividade para celulares e tablets */
+@media (max-width: 768px) {
+  .topo {
+    flex-direction: column;
+    gap: 10px;
+  }
+
+  .menu a {
+    margin: 0 10px;
+  }
+
+  .grade-produto {
+    grid-template-columns: 1fr; /* Muda de 3 colunas para 1 coluna no celular */
+  }
+}
