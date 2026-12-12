@@ -145,6 +145,4 @@ body{
     /*wait,progress,help,none, note-allowed,text,vertical-text,crosshair,cell, etc..*/
 }
 
-@media (tamanho da tela) {
-
-}
+@media (max-width: 768px)
