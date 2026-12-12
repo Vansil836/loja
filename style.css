@@ -1,0 +1,150 @@
+html{
+    scroll-behavior: smooth;
+}
+*{
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+@import url(https://googlepis.com);/*importa tipos de letras do gogle*/
+
+body{
+    font-family: 'roboto', sans-serif;
+    background-color: #45cc9f;
+    color: #333333;
+}
+
+/*vamos para as configuraçoes especificas de cada item em nosso html*/
+.topo{
+    background-color: #2b886c;
+    color: #b5f3ad;
+    padding: 16px 32px;
+    display: flex;
+    justify-content: space-between;
+    align-self: center;
+    position: sticky; /*da poder de "adesivo" para a barra de grudar na tela ao rolar*/
+    top: 0;/*gruda bem no topo da tela (distancia zero)*/
+}
+.menu a{
+    color: #b4f87c;
+    text-decoration: none;/*apaga o sublinhado do texto*/
+    margin-left: 20px;
+    font-weight: bold; /*deixa as letras em negrito*/
+}
+/* 0 :hover cria um efeito de sua escolha no elemento em que o mouse passar */
+.menu a:hover {
+    color: aqua;
+}
+
+    /*vamos modificar o dontainer principal e suas seções*/
+
+.container {
+    max-width: 1000px; /*largura maxima no estilo do nosso projeto*/
+    margin: 0 auto; /*centraliza a caixa bem nom meio da tela*/
+    padding: 20px; /*em nosso projeto é um respiro por dentro da borda*/
+}
+
+.secao-loja{
+    margin-bottom: 50px; /*deixa espaço em cada seção*/
+    scroll-margin-top: 80px; /*faz o pulo do lik para antes do header*/
+}
+
+.secao-loja h2 {
+    margin-bottom: 20px; /*afasta o titulo da borda superior da section*/
+    border-left: 5PX solid black; /*desenha um risco grosso a esquerda don titulo*/
+    padding-left: 10PX; /*afasta as letras do titulo desse risco*/
+}
+/*vamos estilizar em grade a nossa div colocando 3x2 (coluna x linha)*/ 
+
+.grade-produto {
+    display: grid; /*liga o modo grade ao inves de somente colunado flex*/
+    grid-template-columns: 1fr 1fr 1fr; /*divide em 3 colunas iguais*/
+    gap: 20px; /*vria um espaço entre cada coluna e linha*/
+}
+
+/*vamos estilizar agora os produtos colocando eles em cards dentro da nossa plataforma*/
+
+.card{
+    background-color: rgba(255, 87, 227, 0.555);
+    padding: 15px; /*espaço interno entre a borda e o conteúdo*/
+    border-radius: 10px; /*arredonda as quinas*/
+    text-align: center;/*centraliza os textos*/
+    box-shadow: 0 2px 6px rgba(0, 0, 0, 0.6); /*desenha um sombreamento suave atras do card*/
+}
+.card1{
+    background-color: rgba(17, 30, 146, 0.555);
+    padding: 15px; /*espaço interno entre a borda e o conteúdo*/
+    border-radius: 10px; /*arredonda as quinas*/
+    text-align: center;/*centraliza os textos*/
+    box-shadow: 0 2px 6px rgba(0, 0, 0, 0.6); /*desenha um sombreamento suave atras do card*/
+}
+.card2{
+    background-color: rgba(63, 230, 63, 0.555);
+    padding: 15px; /*espaço interno entre a borda e o conteúdo*/
+    border-radius: 10px; /*arredonda as quinas*/
+    text-align: center;/*centraliza os textos*/
+    box-shadow: 0 2px 6px rgba(0, 0, 0, 0.6); /*desenha um sombreamento suave atras do card*/
+}
+.card3{
+    background-color: rgba(212, 188, 47, 0.555);
+    padding: 15px; /*espaço interno entre a borda e o conteúdo*/
+    border-radius: 10px; /*arredonda as quinas*/
+    text-align: center;/*centraliza os textos*/
+    box-shadow: 0 2px 6px rgba(0, 0, 0, 0.6); /*desenha um sombreamento suave atras do card*/
+}
+.card img{
+     width: 100;/*faz a foto ocupar toda a largura do cartão*/
+     height: 300px;/*trava a altura da foto rm 300px*/
+     object-fit: cover;
+     border-radius: 6px;
+     margin-bottom: 10px; /*da um folego na parte de baixo da foto*/
+}
+.card1 img{
+     width: 100;/*faz a foto ocupar toda a largura do cartão*/
+     height: 300px;/*trava a altura da foto rm 300px*/
+     object-fit: cover;
+     border-radius: 6px;
+     margin-bottom: 10px; /*da um folego na parte de baixo da foto*/
+}
+.card2 img{
+     width: 100;/*faz a foto ocupar toda a largura do cartão*/
+     height: 300px;/*trava a altura da foto rm 300px*/
+     object-fit: cover;
+     border-radius: 6px;
+     margin-bottom: 10px; /*da um folego na parte de baixo da foto*/
+}
+.card3 img{
+     width: 100;/*faz a foto ocupar toda a largura do cartão*/
+     height: 300px;/*trava a altura da foto rm 300px*/
+     object-fit: cover;
+     border-radius: 6px;
+     margin-bottom: 10px; /*da um folego na parte de baixo da foto*/
+}
+.card h3{
+    font-size: 1.1rem; /*deixa a letra um pouco mairo que o tamanho padrão correspondente que no caso é o h3*/
+    margin-bottom: 6px;/*alivio na parte de baixo do texto*/
+}
+.preco{
+    font-size: 1.1rem;
+    font-weight: bold;
+    color: #f3adad;
+    margin-bottom: 12px;
+}
+.btn-comprar{
+    display: inline-block;/*faz o link ganhara altura e largura como uma caixa*/
+    background-color: #f8f8f8;
+    text-decoration: none; /*tira o sublinhado do link*/
+    padding: 10px 20px;
+    border-radius: 5px;
+    font-size: 0.9rem;/*90% do tamanho da letra*/
+}
+.btn-comprar:hover{
+    background-color: aqua;
+    cursor: pointer;/*,uda o ponteiro do mouase para maozinha ao passar por cima*/
+    /*wait,progress,help,none, note-allowed,text,vertical-text,crosshair,cell, etc..*/
+}
+
+@media (tamanho da tela) {
+
+}
