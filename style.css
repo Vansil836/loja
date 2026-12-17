@@ -152,7 +152,7 @@ body{
         grid-template-columns: 1fr 1fr;
     }
 }
-@media (max-width: 412px) {
+@media (max-width: 480px) {
     .topo{
         /*pega nosso header e coloca em coluna*/
         flex-direction: column;
@@ -167,6 +167,30 @@ body{
         grid-template-columns: 1fr;
     }
 }
+@media (max-width: 412px) {
+    .topo {
+        /* Pega o header e coloca em coluna */
+        flex-direction: column;
+        gap: 10px;
+    }
+
+    /* Centraliza os links <a> do menu no smartphone */
+    .menu {
+        display: flex;
+        justify-content: center;
+        flex-wrap: wrap; /* Evita quebra feia se houver muitos links */
+    }
+
+    .menu a {
+        margin: 0 8px; /* Tira a margem só da esquerda e coloca 8px dos dois lados */
+    }
+
+    /* Muda a grade dos produtos para apenas 1 coluna no celular */
+    .grade-produto {
+        grid-template-columns: 1fr;
+    }
+} /* 
+
 @media (max-width: 50px) {
     
 }
