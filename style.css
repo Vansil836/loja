@@ -66,7 +66,7 @@ body{
 /*vamos estilizar agora os produtos colocando eles em cards dentro da nossa plataforma*/
 
 .card{
-    background-color: rgba(255, 87, 227, 0.555);
+    background-color: rgba(207, 32, 120, 0.822);
     padding: 15px; /*espaço interno entre a borda e o conteúdo*/
     border-radius: 10px; /*arredonda as quinas*/
     text-align: center;/*centraliza os textos*/
@@ -87,7 +87,7 @@ body{
     box-shadow: 0 2px 6px rgba(0, 0, 0, 0.6); /*desenha um sombreamento suave atras do card*/
 }
 .card3{
-    background-color: rgba(212, 188, 47, 0.555);
+    background-color: rgba(212, 137, 39, 0.555);
     padding: 15px; /*espaço interno entre a borda e o conteúdo*/
     border-radius: 10px; /*arredonda as quinas*/
     text-align: center;/*centraliza os textos*/
@@ -145,8 +145,28 @@ body{
     /*wait,progress,help,none, note-allowed,text,vertical-text,crosshair,cell, etc..*/
 }
 
+/*responsividade é adaptar o grafismo do site para varios tamanhos de tela sem bagunçar o conteúdo da pagina*/
 @media (max-width: 768px) {
-  .container {
-    flex-direction: column;
-  }
+    /*vamos mudar a grade para duas coluna*/
+    .grade-produto {
+        grid-template-columns: 1fr 1fr;
+    }
+}
+@media (max-width: 412px) {
+    .topo{
+        /*pega nosso header e coloca em coluna*/
+        flex-direction: column;
+        gap: 10px;
+    }
+    /*centraliza os links <a> do meni no smartphone*/
+    .menu a{
+        margin: 0 8px; /*tira a margem só da esquerda e coloca 8px dos dois lados*/
+    }
+    /*mudamos a grade dos produtos para apenas 1 coluna no celular*/
+    .grade-produto{
+        grid-template-columns: 1fr;
+    }
+}
+@media (max-width: 50px) {
+    
 }
